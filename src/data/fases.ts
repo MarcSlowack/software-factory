@@ -14,12 +14,8 @@ export const fases: Fase[] = [
       { titel: 'Pilotproject gekozen: deze website', status: 'klaar' },
       { titel: 'Doel in een zin opgeschreven', status: 'klaar' },
       { titel: 'Grenzen voor agents vastgelegd in CLAUDE.md', status: 'klaar' },
-      {
-        titel: 'Rollen vastgelegd (wie schrijft taken, reviewt, merget)',
-        status: 'wacht',
-        noot: 'Solo of team?',
-      },
-      { titel: 'Abonnement of API-route gekozen', status: 'wacht', noot: 'Keuze van Marc' },
+      { titel: 'Rollen vastgelegd: Marc schrijft taken, reviewt en merget', status: 'klaar' },
+      { titel: 'Abonnement gekozen: Claude Pro', status: 'klaar' },
       { titel: 'Drie meetpunten gekozen', status: 'klaar' },
     ],
   },
@@ -102,10 +98,11 @@ export const fases: Fase[] = [
     samenvatting: 'Elke pull request een testlink, na de merge live.',
     taken: [
       { titel: 'wrangler.jsonc in de repository', status: 'klaar' },
+      { titel: 'Cloudflare-account aangemaakt', status: 'klaar' },
       {
-        titel: 'Cloudflare-account en Workers Builds gekoppeld',
+        titel: 'Repository gekoppeld via Workers Builds',
         status: 'wacht',
-        noot: 'Account van Marc',
+        noot: 'Koppeling in het dashboard',
       },
       { titel: 'Preview builds per pull request', status: 'gepland' },
       { titel: 'Merge naar main gaat automatisch live', status: 'gepland' },
