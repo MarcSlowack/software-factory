@@ -77,8 +77,8 @@ export const fases: Fase[] = [
     samenvatting: 'Elke pull request krijgt een AI-review naast de CI-checks.',
     taken: [
       { titel: 'Workflows voor AI-review en @claude', status: 'klaar' },
-      { titel: 'OAuth-token als GitHub Secret', status: 'wacht', noot: 'Token van Marc' },
-      { titel: 'AI-review getest op een pull request', status: 'gepland' },
+      { titel: 'OAuth-token als GitHub Secret', status: 'klaar' },
+      { titel: 'AI-review getest op een pull request', status: 'klaar' },
       { titel: '@claude werkt in issues', status: 'gepland' },
       { titel: 'Security-scan (Dependabot)', status: 'klaar' },
     ],
@@ -112,9 +112,16 @@ export const fases: Fase[] = [
     week: 'Week 5 en verder',
     samenvatting: 'De website leest zijn eigen bouwlogboek voor.',
     taken: [
-      { titel: 'Besloten welke onderdelen stem krijgen', status: 'gepland' },
-      { titel: 'API-sleutel als secret in Cloudflare', status: 'gepland' },
-      { titel: 'Skill /stem met vaste stemkeuze', status: 'gepland' },
+      { titel: 'Besloten: het bouwlogboek wordt voorgelezen', status: 'klaar' },
+      {
+        titel: 'Worker die ElevenLabs aanroept, met opslag in KV',
+        status: 'wacht',
+        noot: 'Testen met sleutel',
+      },
+      { titel: 'Skill /stem met vaste stemkeuze', status: 'klaar' },
+      { titel: 'ElevenLabs-MCP in .mcp.json', status: 'wacht', noot: 'Nog niet getest' },
+      { titel: 'API-sleutel als secret in Cloudflare', status: 'wacht', noot: 'Sleutel van Marc' },
+      { titel: 'Voorlezen getest op de live site', status: 'gepland' },
     ],
   },
 ]

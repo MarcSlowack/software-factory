@@ -1,5 +1,7 @@
 import type { LogItem } from '../data/types'
 import { formatDatum, sorteerLogboek } from '../lib/voortgang'
+import { logSleutel } from '../lib/voorlezen'
+import { VoorleesKnop } from './VoorleesKnop'
 
 export function Logboek({ items }: { items: LogItem[] }) {
   return (
@@ -12,6 +14,7 @@ export function Logboek({ items }: { items: LogItem[] }) {
               {item.titel} <span className="log-fase">fase {item.fase}</span>
             </h3>
             <p>{item.tekst}</p>
+            <VoorleesKnop sleutel={logSleutel(item)} titel={item.titel} />
           </div>
         </li>
       ))}
