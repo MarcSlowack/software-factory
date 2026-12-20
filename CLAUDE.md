@@ -21,6 +21,12 @@ ver de bouw van de factory staat. Agents bouwen, een mens reviewt en merget.
 - `src/components/`: React-componenten, een per bestand.
 - `wrangler.jsonc`: Cloudflare Worker met statische assets uit `dist/`.
 
+## Rollen
+
+- Marc werkt alleen: hij schrijft de taken, reviewt en merget. Claude Code (Pro-abonnement) bouwt.
+- Een pull request heeft geen verplichte goedkeuring, maar wel een groene check `check`. Merge
+  gebeurt altijd door Marc, nooit door een agent.
+
 ## Werkstroom (altijd)
 
 1. Werk vanuit een issue met acceptatiecriteria. Bij een grotere taak: eerst een plan.
