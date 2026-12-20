@@ -98,13 +98,17 @@ describe('worker', () => {
   })
 
   it('geeft 502 en lekt geen details als ElevenLabs faalt', async () => {
+    const lang = 'quota op ' + 'x'.repeat(1000)
     vi.stubGlobal(
       'fetch',
-      vi.fn(async () => new Response('quota op', { status: 429 })),
+      vi.fn(async () => new Response(lang, { status: 429 })),
     )
-    vi.spyOn(console, 'error').mockImplementation(() => {})
+    const log = vi.spyOn(console, 'error').mockImplementation(() => {})
     const res = await worker.fetch(new Request(url(sleutel)), maakEnv(), ctx)
     expect(res.status).toBe(502)
     expect(await res.text()).not.toContain('quota')
+    const gelogd = String(log.mock.calls[0][2])
+    expect(gelogd).toContain('quota op')
+    expect(gelogd.length).toBeLessThanOrEqual(200)
   })
 })
