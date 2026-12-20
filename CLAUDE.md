@@ -28,6 +28,13 @@ ver de bouw van de factory staat. Agents bouwen, een mens reviewt en merget.
 - Live: https://software-factory.marcslowack.workers.dev (Workers Builds deployt `main`).
 - Elke pull request krijgt een testlink van Cloudflare als opmerking. Controleer die voor de merge.
 
+## Reviews
+
+- `.github/workflows/claude-review.yml`: Claude reviewt elke pull request (advies, nooit goedkeuring).
+- `.github/workflows/claude.yml`: `@claude` in een issue of pull request start Claude in GitHub.
+- Beide gebruiken het secret `CLAUDE_CODE_OAUTH_TOKEN` (Claude Pro). Pas de review aan via de
+  prompt in `claude-review.yml`.
+
 ## Rollen
 
 - Marc werkt alleen: hij schrijft de taken, reviewt en merget. Claude Code (Pro-abonnement) bouwt.
