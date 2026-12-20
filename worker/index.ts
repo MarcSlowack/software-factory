@@ -57,7 +57,7 @@ export async function voorlezen(request: Request, env: Env, ctx: ExecutionContex
     },
   )
   if (!antwoord.ok) {
-    console.error('ElevenLabs gaf een fout', antwoord.status, await antwoord.text())
+    console.error('ElevenLabs gaf een fout', antwoord.status, (await antwoord.text()).slice(0, 200))
     return fout(502, 'Voorlezen lukt nu even niet.')
   }
 
