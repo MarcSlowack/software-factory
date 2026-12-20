@@ -16,6 +16,8 @@
     "binding": "ASSETS",
     "run_worker_first": ["/api/*"],
   },
+  // Opslag voor voorgelezen audio. Cloudflare maakt de namespace zelf aan bij de eerste deploy.
+  "kv_namespaces": [{ "binding": "AUDIO" }],
   // Geen geheimen hier. De sleutel staat als secret ELEVENLABS_API_KEY in Cloudflare.
   "vars": {
     "ELEVENLABS_VOICE_ID": "JBFqnCBsd6RMkjVDRZzb",

@@ -9,7 +9,7 @@ export const logboek: LogItem[] = [
     datum: '2026-12-20',
     titel: 'De site krijgt een stem',
     tekst:
-      'Elke regel in dit logboek kan nu voorgelezen worden. De Worker op Cloudflare vraagt de audio op bij ElevenLabs en bewaart die, zodat dezelfde tekst maar een keer betaald wordt.',
+      'Elke regel in dit logboek kan nu voorgelezen worden. De Worker op Cloudflare vraagt de audio op bij ElevenLabs en bewaart die in KV, zodat dezelfde tekst maar een keer betaald wordt. De eerste AI-review vond dat de gewone cache op workers.dev niet werkt.',
     fase: 8,
   },
   {

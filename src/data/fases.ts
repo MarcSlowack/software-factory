@@ -46,7 +46,7 @@ export const fases: Fase[] = [
       { titel: 'Hook die .env en secrets blokkeert', status: 'klaar' },
       { titel: 'Skills: /nieuwe-feature, /bugfix, /release', status: 'klaar' },
       { titel: 'Subagents: tester en reviewer', status: 'klaar' },
-      { titel: 'MCP-koppeling met ElevenLabs', status: 'klaar' },
+      { titel: 'MCP-koppelingen (GitHub, later ElevenLabs)', status: 'gepland' },
     ],
   },
   {
@@ -113,9 +113,13 @@ export const fases: Fase[] = [
     samenvatting: 'De website leest zijn eigen bouwlogboek voor.',
     taken: [
       { titel: 'Besloten: het bouwlogboek wordt voorgelezen', status: 'klaar' },
-      { titel: 'Worker die ElevenLabs aanroept, met cache', status: 'klaar' },
+      {
+        titel: 'Worker die ElevenLabs aanroept, met opslag in KV',
+        status: 'wacht',
+        noot: 'Testen met sleutel',
+      },
       { titel: 'Skill /stem met vaste stemkeuze', status: 'klaar' },
-      { titel: 'ElevenLabs-MCP in .mcp.json', status: 'klaar' },
+      { titel: 'ElevenLabs-MCP in .mcp.json', status: 'wacht', noot: 'Nog niet getest' },
       { titel: 'API-sleutel als secret in Cloudflare', status: 'wacht', noot: 'Sleutel van Marc' },
       { titel: 'Voorlezen getest op de live site', status: 'gepland' },
     ],

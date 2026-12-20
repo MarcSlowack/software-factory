@@ -476,9 +476,10 @@ h2 {
   border-color: var(--accent);
 }
 
-.luister:disabled {
+.voorlezen-melding {
+  margin-left: 0.6rem;
+  font-size: 0.82rem;
   color: var(--zacht);
-  cursor: default;
 }
 
 .voet {

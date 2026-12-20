@@ -10,6 +10,12 @@ const url = (id: string) => `https://site.test/api/voorlezen?id=${encodeURICompo
 function maakEnv(overrides: Partial<Env> = {}): Env {
   return {
     ASSETS: { fetch: vi.fn(async () => new Response('site')) } as unknown as Fetcher,
+    AUDIO: {
+      get: vi.fn(async (sleutel: string) => opgeslagen.get(sleutel) ?? null),
+      put: vi.fn(async (sleutel: string, waarde: ArrayBuffer) => {
+        opgeslagen.set(sleutel, waarde)
+      }),
+    } as unknown as KVNamespace,
     ELEVENLABS_API_KEY: 'test-sleutel',
     ELEVENLABS_VOICE_ID: 'stem123',
     ELEVENLABS_MODEL: 'eleven_multilingual_v2',
@@ -18,18 +24,10 @@ function maakEnv(overrides: Partial<Env> = {}): Env {
 }
 
 const ctx = { waitUntil: vi.fn(), passThroughOnException: vi.fn() } as unknown as ExecutionContext
-let opgeslagen: Map<string, Response>
+let opgeslagen: Map<string, ArrayBuffer>
 
 beforeEach(() => {
   opgeslagen = new Map()
-  vi.stubGlobal('caches', {
-    default: {
-      match: vi.fn(async (req: Request) => opgeslagen.get(req.url)?.clone()),
-      put: vi.fn(async (req: Request, res: Response) => {
-        opgeslagen.set(req.url, res)
-      }),
-    },
-  })
 })
 
 afterEach(() => {
@@ -74,7 +72,18 @@ describe('worker', () => {
     expect(JSON.parse(init.body as string).text).toContain(logboek[0].titel)
   })
 
-  it('haalt dezelfde tekst de tweede keer uit de cache', async () => {
+  it('bewaart de audio onder de logsleutel met een hash', async () => {
+    vi.stubGlobal(
+      'fetch',
+      vi.fn(async () => new Response('mp3', { status: 200 })),
+    )
+    await worker.fetch(new Request(url(sleutel)), maakEnv(), ctx)
+    await Promise.all(vi.mocked(ctx.waitUntil).mock.calls.map(([p]) => p))
+    const [opslagSleutel] = [...opgeslagen.keys()]
+    expect(opslagSleutel).toMatch(new RegExp(`^${sleutel}/[0-9a-f]{16}$`))
+  })
+
+  it('haalt dezelfde tekst de tweede keer uit de opslag', async () => {
     const fetchMock = vi.fn(async () => new Response('mp3', { status: 200 }))
     vi.stubGlobal('fetch', fetchMock)
     const env = maakEnv()
