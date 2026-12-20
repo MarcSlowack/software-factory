@@ -76,7 +76,9 @@ export const fases: Fase[] = [
     week: 'Week 3 tot 4',
     samenvatting: 'Elke pull request krijgt een AI-review naast de CI-checks.',
     taken: [
-      { titel: 'Claude GitHub App en review-workflow', status: 'gepland' },
+      { titel: 'Workflows voor AI-review en @claude', status: 'klaar' },
+      { titel: 'OAuth-token als GitHub Secret', status: 'wacht', noot: 'Token van Marc' },
+      { titel: 'AI-review getest op een pull request', status: 'gepland' },
       { titel: '@claude werkt in issues', status: 'gepland' },
       { titel: 'Security-scan (Dependabot)', status: 'klaar' },
     ],
