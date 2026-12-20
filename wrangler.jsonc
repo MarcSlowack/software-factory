@@ -4,6 +4,9 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "software-factory",
   "compatibility_date": "2026-12-01",
+  // Publiek adres op <naam>.<account>.workers.dev, en een eigen testlink per versie.
+  "workers_dev": true,
+  "preview_urls": true,
   "assets": {
     "directory": "./dist",
     "not_found_handling": "single-page-application",
