@@ -21,6 +21,11 @@ ver de bouw van de factory staat. Agents bouwen, een mens reviewt en merget.
 - `src/components/`: React-componenten, een per bestand.
 - `wrangler.jsonc`: Cloudflare Worker met statische assets uit `dist/`.
 
+## Uitleveren
+
+- Live: https://software-factory.marcslowack.workers.dev (Workers Builds deployt `main`).
+- Elke pull request krijgt een testlink van Cloudflare als opmerking. Controleer die voor de merge.
+
 ## Rollen
 
 - Marc werkt alleen: hij schrijft de taken, reviewt en merget. Claude Code (Pro-abonnement) bouwt.

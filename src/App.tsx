@@ -88,7 +88,8 @@ export default function App() {
       </main>
 
       <footer className="wrap voet">
-        Gebouwd met TypeScript, React en Claude Code. Gehost op Cloudflare zodra de koppeling staat.
+        Gebouwd met TypeScript, React en Claude Code. Gehost op Cloudflare: elke merge naar main
+        staat binnen een minuut live.
       </footer>
     </>
   )

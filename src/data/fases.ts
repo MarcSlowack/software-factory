@@ -99,13 +99,9 @@ export const fases: Fase[] = [
     taken: [
       { titel: 'wrangler.jsonc in de repository', status: 'klaar' },
       { titel: 'Cloudflare-account aangemaakt', status: 'klaar' },
-      {
-        titel: 'Repository gekoppeld via Workers Builds',
-        status: 'wacht',
-        noot: 'Koppeling in het dashboard',
-      },
-      { titel: 'Preview builds per pull request', status: 'gepland' },
-      { titel: 'Merge naar main gaat automatisch live', status: 'gepland' },
+      { titel: 'Repository gekoppeld via Workers Builds', status: 'klaar' },
+      { titel: 'Preview builds per pull request', status: 'klaar' },
+      { titel: 'Merge naar main gaat automatisch live', status: 'klaar' },
     ],
   },
   {
