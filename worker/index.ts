@@ -25,7 +25,8 @@ async function korteHash(waarde: string): Promise<string> {
 
 const AUDIO_HEADERS = {
   'content-type': 'audio/mpeg',
-  'cache-control': 'public, max-age=31536000, immutable',
+  // Kort cachen: de URL blijft gelijk als de logtekst verandert, de audio in KV niet.
+  'cache-control': 'public, max-age=3600',
 }
 
 function fout(status: number, melding: string): Response {

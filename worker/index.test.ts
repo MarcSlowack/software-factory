@@ -66,6 +66,7 @@ describe('worker', () => {
 
     expect(res.status).toBe(200)
     expect(res.headers.get('content-type')).toBe('audio/mpeg')
+    expect(res.headers.get('cache-control')).not.toContain('immutable')
     const [aanroepUrl, init] = fetchMock.mock.calls[0] as unknown as [string, RequestInit]
     expect(aanroepUrl).toContain('/v1/text-to-speech/stem123')
     expect((init.headers as Record<string, string>)['xi-api-key']).toBe('test-sleutel')

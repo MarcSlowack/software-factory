@@ -19,6 +19,8 @@ Kostenregels:
 - Bewaar audio in KV (binding `AUDIO`), niet in de Cache API: die werkt niet op workers.dev.
   Dezelfde tekst mag maar een keer betaald worden. KV is eventually consistent: twee gelijktijdige
   eerste aanvragen kunnen allebei betalen. Dat is geaccepteerd, want het gebeurt hooguit een keer per regel.
+- Oude audio (na een gewijzigde tekst, stem of model) blijft bewust in KV staan: dat kost bijna
+  niets, en zo hoeft niets opnieuw betaald te worden als een wijziging wordt teruggedraaid.
 
 Werkwijze:
 
