@@ -34,8 +34,8 @@ export const fases: Fase[] = [
       { titel: 'CI-workflow voor GitHub Actions geschreven', status: 'klaar' },
       { titel: 'Pull request- en issue-templates', status: 'klaar' },
       { titel: 'Secrets buiten de repository (.gitignore)', status: 'klaar' },
-      { titel: 'Repository op GitHub aangemaakt', status: 'wacht', noot: 'GitHub koppelen' },
-      { titel: 'Branch protection op main met verplichte checks', status: 'gepland' },
+      { titel: 'Repository op GitHub aangemaakt', status: 'klaar' },
+      { titel: 'Branch protection op main met verplichte checks', status: 'klaar' },
     ],
   },
   {
