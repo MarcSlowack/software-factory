@@ -7,6 +7,13 @@ import type { LogItem } from './types'
 export const logboek: LogItem[] = [
   {
     datum: '2026-12-20',
+    titel: 'De site krijgt een stem',
+    tekst:
+      'Elke regel in dit logboek kan nu voorgelezen worden. De Worker op Cloudflare vraagt de audio op bij ElevenLabs en bewaart die, zodat dezelfde tekst maar een keer betaald wordt.',
+    fase: 8,
+  },
+  {
+    datum: '2026-12-20',
     titel: 'De site staat live',
     tekst:
       'Cloudflare is gekoppeld. Elke pull request krijgt een eigen testlink, en na de merge naar main staat de site binnen een minuut live.',

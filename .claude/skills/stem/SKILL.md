@@ -1,0 +1,26 @@
+---
+name: stem
+description: Werk aan stem en audio met ElevenLabs volgens de vaste keuzes van de factory.
+---
+
+# Stem en audio
+
+Vaste keuzes:
+
+- Stem: `ELEVENLABS_VOICE_ID` in `wrangler.jsonc`. Verander die alleen als Marc erom vraagt.
+- Model: `eleven_multilingual_v2`, taal Nederlands, rustige en duidelijke toon.
+- De browser praat nooit rechtstreeks met ElevenLabs. Alles loopt via `worker/index.ts`, met de
+  sleutel als Cloudflare-secret `ELEVENLABS_API_KEY`.
+
+Kostenregels:
+
+- Lees alleen vaste tekst voor (zoals het logboek), nooit vrije invoer van bezoekers.
+- Houd tekst onder `MAX_TEKENS` uit `src/lib/voorlezen.ts`.
+- Cache audio. Dezelfde tekst mag maar een keer betaald worden.
+
+Werkwijze:
+
+1. Schrijf eerst tests voor de Worker met een nep-`fetch`. Roep ElevenLabs nooit aan in tests.
+2. Draai `npm run check`.
+3. Zet in de pull request dat de reviewer de audio in de testlink moet beluisteren.
+4. Stemmen klonen alleen met schriftelijke toestemming van de persoon van wie de stem is.
