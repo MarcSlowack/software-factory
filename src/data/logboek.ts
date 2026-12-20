@@ -1,0 +1,29 @@
+import type { LogItem } from './types'
+
+/**
+ * Het bouwlogboek. Nieuwste bovenaan.
+ * Elke pull request die de factory verandert, voegt hier een regel toe.
+ */
+export const logboek: LogItem[] = [
+  {
+    datum: '2026-12-20',
+    titel: 'Agentregels en vaste werkwijzen',
+    tekst:
+      'CLAUDE.md, permissies, hooks, drie skills en twee subagents staan in de repository. Elke agent werkt nu met dezelfde regels.',
+    fase: 2,
+  },
+  {
+    datum: '2026-12-20',
+    titel: 'Het fundament staat',
+    tekst:
+      'TypeScript, React en Vite opgezet, met lint, formattering, typecheck en tests achter een commando: npm run check. De CI-workflow en templates zijn klaar.',
+    fase: 1,
+  },
+  {
+    datum: '2026-12-20',
+    titel: 'Start van scratch',
+    tekst:
+      'Doel vastgelegd: deze website is het pilotproject. Hij wordt door de factory zelf gebouwd en laat zien hoe ver die is.',
+    fase: 0,
+  },
+]
