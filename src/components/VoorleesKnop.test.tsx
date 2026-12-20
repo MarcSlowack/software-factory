@@ -85,4 +85,14 @@ describe('VoorleesKnop', () => {
     await waitFor(() => expect(gemaakt[0].pause).toHaveBeenCalled())
     expect(screen.getByRole('button', { name: 'Luister naar: A' })).toBeInTheDocument()
   })
+
+  it('stopt de audio als de knop verdwijnt', async () => {
+    vi.stubGlobal('Audio', NepAudio)
+    const { unmount } = render(<VoorleesKnop sleutel="z" titel="Z" />)
+    fireEvent.click(screen.getByRole('button'))
+    await screen.findByRole('button', { name: 'Stop' })
+
+    unmount()
+    expect(NepAudio.laatste.pause).toHaveBeenCalled()
+  })
 })

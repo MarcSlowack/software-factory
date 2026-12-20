@@ -17,7 +17,8 @@ Kostenregels:
 - Lees alleen vaste tekst voor (zoals het logboek), nooit vrije invoer van bezoekers.
 - Houd tekst onder `MAX_TEKENS` uit `src/lib/voorlezen.ts`.
 - Bewaar audio in KV (binding `AUDIO`), niet in de Cache API: die werkt niet op workers.dev.
-  Dezelfde tekst mag maar een keer betaald worden.
+  Dezelfde tekst mag maar een keer betaald worden. KV is eventually consistent: twee gelijktijdige
+  eerste aanvragen kunnen allebei betalen. Dat is geaccepteerd, want het gebeurt hooguit een keer per regel.
 
 Werkwijze:
 

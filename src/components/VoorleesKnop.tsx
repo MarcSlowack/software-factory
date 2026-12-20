@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 
 type Stand = 'stil' | 'laden' | 'speelt' | 'fout'
 
@@ -13,6 +13,15 @@ function isAfgebroken(fout: unknown): boolean {
 export function VoorleesKnop({ sleutel, titel }: { sleutel: string; titel: string }) {
   const audio = useRef<HTMLAudioElement | null>(null)
   const [stand, setStand] = useState<Stand>('stil')
+
+  // Stop de audio als de knop van de pagina verdwijnt.
+  useEffect(
+    () => () => {
+      audio.current?.pause()
+      if (huidige?.audio === audio.current) huidige = null
+    },
+    [],
+  )
 
   function stop() {
     audio.current?.pause()

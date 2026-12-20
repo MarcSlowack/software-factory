@@ -78,7 +78,7 @@ export const fases: Fase[] = [
     taken: [
       { titel: 'Workflows voor AI-review en @claude', status: 'klaar' },
       { titel: 'OAuth-token als GitHub Secret', status: 'klaar' },
-      { titel: 'AI-review getest op een pull request', status: 'gepland' },
+      { titel: 'AI-review getest op een pull request', status: 'klaar' },
       { titel: '@claude werkt in issues', status: 'gepland' },
       { titel: 'Security-scan (Dependabot)', status: 'klaar' },
     ],
