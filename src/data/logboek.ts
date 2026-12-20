@@ -7,6 +7,13 @@ import type { LogItem } from './types'
 export const logboek: LogItem[] = [
   {
     datum: '2026-12-20',
+    titel: 'Een tweede paar ogen',
+    tekst:
+      'Elke pull request krijgt een review van Claude, als advies voor de menselijke reviewer. Met @claude in een issue kan een taak ook vanuit GitHub gestart worden.',
+    fase: 5,
+  },
+  {
+    datum: '2026-12-20',
     titel: 'De site staat live',
     tekst:
       'Cloudflare is gekoppeld. Elke pull request krijgt een eigen testlink, en na de merge naar main staat de site binnen een minuut live.',
