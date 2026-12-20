@@ -115,13 +115,12 @@ export const fases: Fase[] = [
       { titel: 'Besloten: het bouwlogboek wordt voorgelezen', status: 'klaar' },
       {
         titel: 'Worker die ElevenLabs aanroept, met opslag in KV',
-        status: 'wacht',
-        noot: 'Testen met sleutel',
+        status: 'klaar',
       },
       { titel: 'Skill /stem met vaste stemkeuze', status: 'klaar' },
       { titel: 'ElevenLabs-MCP in .mcp.json', status: 'wacht', noot: 'Nog niet getest' },
-      { titel: 'API-sleutel als secret in Cloudflare', status: 'wacht', noot: 'Sleutel van Marc' },
-      { titel: 'Voorlezen getest op de live site', status: 'gepland' },
+      { titel: 'API-sleutel als secret in Cloudflare', status: 'klaar' },
+      { titel: 'Voorlezen getest op de live site', status: 'klaar' },
     ],
   },
 ]
