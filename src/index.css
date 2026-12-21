@@ -458,6 +458,18 @@ h2 {
   }
 }
 
+.log-meer {
+  margin-top: 0.5rem;
+  font: inherit;
+  font-weight: 600;
+  color: var(--accent);
+  background: transparent;
+  border: 1px solid var(--lijn);
+  border-radius: 99px;
+  padding: 0.4rem 1rem;
+  cursor: pointer;
+}
+
 .luister {
   margin-top: 0.6rem;
   font: inherit;
