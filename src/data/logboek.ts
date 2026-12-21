@@ -7,6 +7,13 @@ import type { LogItem } from './types'
 export const logboek: LogItem[] = [
   {
     datum: '2026-12-21',
+    titel: 'Een plafond op de kosten',
+    tekst:
+      'De sleutel voor ElevenLabs heeft nu een vaste creditlimiet per periode en mag alleen spraak maken. Cloudflare draait op het gratis plan, dat stopt in plaats van te factureren. Claude Pro heeft een vaste prijs. Zo kan de factory nooit onverwacht veel kosten.',
+    fase: 6,
+  },
+  {
+    datum: '2026-12-21',
     titel: 'Tien taken door de lopende band',
     tekst:
       'Sinds de eerste test zijn tien taken van issue tot merge gegaan, telkens met een eigen branch, een groene check en een merge door Marc. Sinds pull request 14 kijkt ook Claude elke wijziging na. Daarmee is de werkstroom van fase 3 bewezen.',
