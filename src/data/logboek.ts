@@ -16,7 +16,7 @@ export const logboek: LogItem[] = [
     datum: '2026-12-21',
     titel: 'Claude kijkt mee in GitHub',
     tekst:
-      'De GitHub-koppeling voor agents werkt. Aanmelden via de browser lukte niet, dus leest de koppeling nu een token met alleen leesrechten uit de computer van Marc. De eerste vraag, welke issues er openstaan, gaf het juiste antwoord: geen.',
+      'De GitHub-koppeling voor agents werkt in lokale Claude-sessies. Aanmelden via de browser lukte niet, dus leest de koppeling nu een token met alleen leesrechten uit de computer van Marc. De eerste vraag, welke issues er openstaan, gaf het juiste antwoord: geen.',
     fase: 2,
   },
   {
