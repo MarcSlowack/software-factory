@@ -1,5 +1,9 @@
 {
   "mcpServers": {
+    "github": {
+      "type": "http",
+      "url": "https://api.githubcopilot.com/mcp/"
+    },
     "elevenlabs": {
       "type": "http",
       "url": "https://api.elevenlabs.io/v1/mcp"
