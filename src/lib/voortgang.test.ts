@@ -8,6 +8,7 @@ import {
   huidigeFase,
   laatsteBijwerking,
   openBeslissingen,
+  paginaTitel,
   sorteerLogboek,
   totaleVoortgang,
   voortgangVanTaken,
@@ -118,5 +119,15 @@ describe('de echte data', () => {
     const { procent } = totaleVoortgang(fases)
     expect(procent).toBeGreaterThanOrEqual(0)
     expect(procent).toBeLessThanOrEqual(100)
+  })
+  it('maakt de paginatitel uit een percentage', () => {
+    expect(paginaTitel(88)).toBe('Software factory: 88% klaar')
+    expect(paginaTitel(0)).toBe('Software factory: 0% klaar')
+    expect(paginaTitel(100)).toBe('Software factory: 100% klaar')
+  })
+  it('begrenst en rondt het percentage in de paginatitel af', () => {
+    expect(paginaTitel(87.6)).toBe('Software factory: 88% klaar')
+    expect(paginaTitel(-5)).toBe('Software factory: 0% klaar')
+    expect(paginaTitel(140)).toBe('Software factory: 100% klaar')
   })
 })

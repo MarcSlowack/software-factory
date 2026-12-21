@@ -70,3 +70,9 @@ export function formatDatum(iso: string): string {
   if (!jaar || !maand || !dag || maand > 12) return iso
   return `${dag} ${maanden[maand - 1]} ${jaar}`
 }
+
+/** De titel van het tabblad: 88 wordt "Software factory: 88% klaar". */
+export function paginaTitel(procent: number): string {
+  const begrensd = Math.min(100, Math.max(0, Math.round(procent)))
+  return `Software factory: ${begrensd}% klaar`
+}
