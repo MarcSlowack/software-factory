@@ -54,6 +54,11 @@ ver de bouw van de factory staat. Agents bouwen, een mens reviewt en merget.
 5. Open een pull request met het template ingevuld en een link naar het issue. Houd het klein
    (onder ongeveer 400 regels).
 
+## Parallel werken
+
+- Meerdere sessies tegelijk: elk in een eigen worktree via `scripts/worktree.sh <issue> <omschrijving>`,
+  of via `@claude` in aparte issues. Nooit twee sessies in dezelfde map. Zie de skill `/parallel`.
+
 ## Harde regels
 
 - Nooit direct naar `main` pushen, nooit `git push --force`.

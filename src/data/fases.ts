@@ -66,7 +66,7 @@ export const fases: Fase[] = [
     week: 'Week 3',
     samenvatting: 'Meerdere agents tegelijk, elk in een eigen worktree.',
     taken: [
-      { titel: 'Worktrees ingericht', status: 'gepland' },
+      { titel: 'Worktrees ingericht', status: 'klaar' },
       { titel: 'Twee parallelle sessies op aparte taken', status: 'gepland' },
     ],
   },

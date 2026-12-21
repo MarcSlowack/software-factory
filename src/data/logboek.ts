@@ -7,6 +7,13 @@ import type { LogItem } from './types'
 export const logboek: LogItem[] = [
   {
     datum: '2026-12-21',
+    titel: 'Elke sessie een eigen werkplaats',
+    tekst:
+      'Met een klein script krijgt elke taak een eigen map en een eigen branch, vanaf de nieuwste versie van main. Zo kunnen twee Claude-sessies tegelijk werken zonder elkaar in de weg te zitten. Het script is getest met twee worktrees naast elkaar.',
+    fase: 4,
+  },
+  {
+    datum: '2026-12-21',
     titel: 'Een plafond op de kosten',
     tekst:
       'De sleutel voor ElevenLabs heeft nu een vaste creditlimiet per periode en mag alleen spraak maken. Cloudflare draait op het gratis plan, dat stopt in plaats van te factureren. Claude Pro heeft een vaste prijs. Alleen het budget voor GitHub Actions moet nog nagekeken worden.',
