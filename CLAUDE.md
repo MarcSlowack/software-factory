@@ -62,6 +62,8 @@ ver de bouw van de factory staat. Agents bouwen, een mens reviewt en merget.
   MCP). Er staat geen sleutel in de repository. Elke gebruiker meldt zich zelf aan.
 - Testen: start `claude` in de repository, typ `/mcp`, kies een server en meld je aan. Vraag daarna
   bijvoorbeeld "welke issues staan open?" of "welke stemmen heb ik?".
+- De GitHub MCP kan schrijven. De harde regels gelden ook daar: nooit mergen en nooit naar `main`
+  pushen via MCP.
 
 ## Parallel werken
 
