@@ -19,7 +19,30 @@ ver de bouw van de factory staat. Agents bouwen, een mens reviewt en merget.
 - `src/data/werkstroom.ts`: de lopende band van taak tot live.
 - `src/lib/voortgang.ts`: pure functies voor voortgang en status. Hier horen tests bij.
 - `src/components/`: React-componenten, een per bestand.
-- `wrangler.jsonc`: Cloudflare Worker met statische assets uit `dist/`.
+- `wrangler.jsonc`: Cloudflare Worker met statische assets uit `dist/` en `/api/*` via de Worker.
+- `worker/index.ts`: de Worker. `/api/voorlezen?id=<logsleutel>` leest een logboekregel voor via
+  ElevenLabs (sleutel: Cloudflare-secret `ELEVENLABS_API_KEY`). Zie de skill `/stem`.
+
+## Uitleveren
+
+- Live: https://software-factory.marcslowack.workers.dev (Workers Builds deployt `main`).
+- Elke pull request krijgt een testlink van Cloudflare als opmerking. Controleer die voor de merge.
+
+## Reviews
+
+- `.github/workflows/claude-review.yml`: Claude reviewt elke pull request (advies, nooit goedkeuring).
+- `.github/workflows/claude.yml`: `@claude` in een issue of pull request start Claude in GitHub.
+  Claude zet het werk op een branch `claude/issue-<nr>-...` en plaatst in het issue een link
+  "Create PR". Marc opent daarmee de pull request, zodat CI en de review starten. Dit geldt
+  alleen voor werk dat Claude in GitHub start. Lokaal blijft `feat/<issue>-...` de regel.
+- Beide gebruiken het secret `CLAUDE_CODE_OAUTH_TOKEN` (Claude Pro). Pas de review aan via de
+  prompt in `claude-review.yml`.
+
+## Rollen
+
+- Marc werkt alleen: hij schrijft de taken, reviewt en merget. Claude Code (Pro-abonnement) bouwt.
+- Een pull request heeft geen verplichte goedkeuring, maar wel een groene check `check`. Merge
+  gebeurt altijd door Marc, nooit door een agent.
 
 ## Werkstroom (altijd)
 

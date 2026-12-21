@@ -6,6 +6,7 @@ import {
   faseStatus,
   formatDatum,
   huidigeFase,
+  laatsteBijwerking,
   openBeslissingen,
   sorteerLogboek,
   totaleVoortgang,
@@ -63,6 +64,21 @@ describe('openBeslissingen', () => {
     const open = openBeslissingen([fase(['klaar', 'wacht'], 3)])
     expect(open).toHaveLength(1)
     expect(open[0]).toMatchObject({ fase: 3, status: 'wacht' })
+  })
+})
+
+describe('laatsteBijwerking', () => {
+  it('geeft de datum van de nieuwste logboekregel', () => {
+    expect(
+      laatsteBijwerking([
+        { datum: '2026-01-01', titel: 'a', tekst: '', fase: 0 },
+        { datum: '2026-03-05', titel: 'b', tekst: '', fase: 0 },
+        { datum: '2026-02-01', titel: 'c', tekst: '', fase: 0 },
+      ]),
+    ).toBe('2026-03-05')
+  })
+  it('geeft undefined bij een leeg logboek', () => {
+    expect(laatsteBijwerking([])).toBeUndefined()
   })
 })
 

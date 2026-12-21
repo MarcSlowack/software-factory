@@ -44,6 +44,11 @@ export function sorteerLogboek(items: LogItem[]): LogItem[] {
   return [...items].sort((a, b) => b.datum.localeCompare(a.datum))
 }
 
+/** De datum (ISO) van de nieuwste logboekregel, of undefined bij een leeg logboek. */
+export function laatsteBijwerking(items: LogItem[]): string | undefined {
+  return sorteerLogboek(items)[0]?.datum
+}
+
 const maanden = [
   'januari',
   'februari',

@@ -458,6 +458,30 @@ h2 {
   }
 }
 
+.luister {
+  margin-top: 0.6rem;
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent);
+  background: transparent;
+  border: 1px solid var(--lijn);
+  border-radius: 99px;
+  padding: 0.3rem 0.85rem;
+  cursor: pointer;
+}
+
+.luister:hover:not(:disabled),
+.luister:focus-visible {
+  border-color: var(--accent);
+}
+
+.voorlezen-melding {
+  margin-left: 0.6rem;
+  font-size: 0.82rem;
+  color: var(--zacht);
+}
+
 .voet {
   padding: 3rem 0 4rem;
   color: var(--zacht);

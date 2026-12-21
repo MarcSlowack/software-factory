@@ -6,6 +6,55 @@ import type { LogItem } from './types'
  */
 export const logboek: LogItem[] = [
   {
+    datum: '2026-12-21',
+    titel: 'De eerste taak vanuit een issue',
+    tekst:
+      'Claude bouwde voor het eerst een taak die in een GitHub-issue stond: de kop toont nu wanneer de factory voor het laatst is bijgewerkt. Marc schreef het issue met acceptatiecriteria, Claude maakte de branch, de test en de pull request.',
+    fase: 5,
+  },
+  {
+    datum: '2026-12-20',
+    titel: 'Het logboek spreekt',
+    tekst:
+      'Voorlezen werkt nu echt op de live site. De sleutel stond eerst bij de bouwinstellingen en niet bij de Worker zelf. Via de Cloudflare-koppeling zag Claude dat de Worker geen enkel secret had. Na de correctie kwam de eerste audio meteen terug.',
+    fase: 8,
+  },
+  {
+    datum: '2026-12-20',
+    titel: 'De site krijgt een stem',
+    tekst:
+      'Elke regel in dit logboek kan nu voorgelezen worden. De Worker op Cloudflare vraagt de audio op bij ElevenLabs en bewaart die in KV, zodat dezelfde tekst maar een keer betaald wordt. De eerste AI-review vond dat de gewone cache op workers.dev niet werkt.',
+    fase: 8,
+  },
+  {
+    datum: '2026-12-20',
+    titel: 'Een tweede paar ogen',
+    tekst:
+      'Elke pull request krijgt een review van Claude, als advies voor de menselijke reviewer. Met @claude in een issue kan een taak ook vanuit GitHub gestart worden.',
+    fase: 5,
+  },
+  {
+    datum: '2026-12-20',
+    titel: 'De site staat live',
+    tekst:
+      'Cloudflare is gekoppeld. Elke pull request krijgt een eigen testlink, en na de merge naar main staat de site binnen een minuut live.',
+    fase: 7,
+  },
+  {
+    datum: '2026-12-20',
+    titel: 'De spelregels zijn rond',
+    tekst:
+      'Marc werkt alleen met Claude Pro: hij schrijft de taken, reviewt en merget. Er is een Cloudflare-account, zodat de site binnenkort live kan.',
+    fase: 0,
+  },
+  {
+    datum: '2026-12-20',
+    titel: 'Main is beschermd',
+    tekst:
+      'De code staat op GitHub. Wijzigingen aan main kunnen alleen nog via een pull request met een groene check. Dit is de eerste pull request die zo binnenkomt.',
+    fase: 1,
+  },
+  {
     datum: '2026-12-20',
     titel: 'Agentregels en vaste werkwijzen',
     tekst:

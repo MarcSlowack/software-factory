@@ -4,12 +4,19 @@ import { werkstroom } from './data/werkstroom'
 import { Lopendeband } from './components/Lopendeband'
 import { FaseKaart } from './components/FaseKaart'
 import { Logboek } from './components/Logboek'
-import { huidigeFase, openBeslissingen, totaleVoortgang } from './lib/voortgang'
+import {
+  formatDatum,
+  huidigeFase,
+  laatsteBijwerking,
+  openBeslissingen,
+  totaleVoortgang,
+} from './lib/voortgang'
 
 export default function App() {
   const voortgang = totaleVoortgang(fases)
   const nu = huidigeFase(fases)
   const open = openBeslissingen(fases)
+  const bijgewerkt = laatsteBijwerking(logboek)
 
   return (
     <>
@@ -43,6 +50,11 @@ export default function App() {
                 <strong>
                   fase {nu.nummer}, {nu.titel.toLowerCase()}
                 </strong>
+              </p>
+            )}
+            {bijgewerkt && (
+              <p className="nu">
+                Laatst bijgewerkt op <time dateTime={bijgewerkt}>{formatDatum(bijgewerkt)}</time>.
               </p>
             )}
           </div>
@@ -88,7 +100,8 @@ export default function App() {
       </main>
 
       <footer className="wrap voet">
-        Gebouwd met TypeScript, React en Claude Code. Gehost op Cloudflare zodra de koppeling staat.
+        Gebouwd met TypeScript, React en Claude Code. Gehost op Cloudflare: elke merge naar main
+        staat binnen een minuut live.
       </footer>
     </>
   )

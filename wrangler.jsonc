@@ -1,12 +1,26 @@
 {
-  // Cloudflare Worker die de gebouwde website uit dist/ serveert.
+  // Cloudflare Worker: serveert de website uit dist/ en de API onder /api/ (worker/index.ts).
   // Workers Builds bouwt met `npm run build` en deployt na elke merge naar main.
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "software-factory",
+  "main": "worker/index.ts",
   "compatibility_date": "2026-12-01",
+  // Publiek adres op <naam>.<account>.workers.dev, en een eigen testlink per versie.
+  "workers_dev": true,
+  "preview_urls": true,
+  // Nodig voor `wrangler preview`: Workers Builds maakt daarmee een Preview per pull request.
+  "previews": {},
   "assets": {
     "directory": "./dist",
     "not_found_handling": "single-page-application",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"],
   },
-  // Later (fase 8): een Worker-script dat ElevenLabs aanroept, met de API-sleutel als secret.
+  // Opslag voor voorgelezen audio. Cloudflare maakt de namespace zelf aan bij de eerste deploy.
+  "kv_namespaces": [{ "binding": "AUDIO" }],
+  // Geen geheimen hier. De sleutel staat als secret ELEVENLABS_API_KEY in Cloudflare.
+  "vars": {
+    "ELEVENLABS_VOICE_ID": "JBFqnCBsd6RMkjVDRZzb",
+    "ELEVENLABS_MODEL": "eleven_multilingual_v2",
+  },
 }
