@@ -22,6 +22,8 @@ ver de bouw van de factory staat. Agents bouwen, een mens reviewt en merget.
 - `wrangler.jsonc`: Cloudflare Worker met statische assets uit `dist/` en `/api/*` via de Worker.
 - `worker/index.ts`: de Worker. `/api/voorlezen?id=<logsleutel>` leest een logboekregel voor via
   ElevenLabs (sleutel: Cloudflare-secret `ELEVENLABS_API_KEY`). Zie de skill `/stem`.
+- `docs/meetpunten.md` en `docs/terugblikken/`: de drie meetpunten en de wekelijkse terugblik. Zie
+  de skill `/terugblik`.
 
 ## Uitleveren
 
