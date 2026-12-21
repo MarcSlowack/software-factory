@@ -56,6 +56,13 @@ ver de bouw van de factory staat. Agents bouwen, een mens reviewt en merget.
 5. Open een pull request met het template ingevuld en een link naar het issue. Houd het klein
    (onder ongeveer 400 regels).
 
+## MCP-koppelingen
+
+- `.mcp.json` bevat twee servers: `github` (officiële GitHub MCP) en `elevenlabs` (gehoste ElevenLabs
+  MCP). Er staat geen sleutel in de repository. Elke gebruiker meldt zich zelf aan.
+- Testen: start `claude` in de repository, typ `/mcp`, kies een server en meld je aan. Vraag daarna
+  bijvoorbeeld "welke issues staan open?" of "welke stemmen heb ik?".
+
 ## Parallel werken
 
 - Meerdere sessies tegelijk: elk in een eigen worktree via `scripts/worktree.sh <issue> <omschrijving>`,

@@ -46,7 +46,11 @@ export const fases: Fase[] = [
       { titel: 'Hook die .env en secrets blokkeert', status: 'klaar' },
       { titel: 'Skills: /nieuwe-feature, /bugfix, /release', status: 'klaar' },
       { titel: 'Subagents: tester en reviewer', status: 'klaar' },
-      { titel: 'MCP-koppelingen (GitHub, later ElevenLabs)', status: 'gepland' },
+      {
+        titel: 'MCP-koppelingen (GitHub, later ElevenLabs)',
+        status: 'wacht',
+        noot: 'Staat in .mcp.json, nog niet getest',
+      },
     ],
   },
   {
