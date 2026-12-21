@@ -7,6 +7,13 @@ import type { LogItem } from './types'
 export const logboek: LogItem[] = [
   {
     datum: '2026-12-21',
+    titel: '@claude werkt in issues',
+    tekst:
+      'Een issue met @claude startte Claude in GitHub. Claude maakte een branch en een link om de pull request te openen. Marc opent die pull request zelf, reviewt en merget.',
+    fase: 5,
+  },
+  {
+    datum: '2026-12-21',
     titel: 'De eerste taak vanuit een issue',
     tekst:
       'Claude bouwde voor het eerst een taak die in een GitHub-issue stond: de kop toont nu wanneer de factory voor het laatst is bijgewerkt. Marc schreef het issue met acceptatiecriteria, Claude maakte de branch, de test en de pull request.',
