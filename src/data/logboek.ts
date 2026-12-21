@@ -7,6 +7,13 @@ import type { LogItem } from './types'
 export const logboek: LogItem[] = [
   {
     datum: '2026-12-21',
+    titel: 'De factory is af',
+    tekst:
+      'Ook de ElevenLabs-koppeling voor agents werkt: Marc meldde zich aan in de browser en Claude kon zijn stemmen opvragen. Daarmee staan alle taken van het stappenplan op klaar. Vanaf nu bouwt de factory gewone features.',
+    fase: 8,
+  },
+  {
+    datum: '2026-12-21',
     titel: 'Claude kijkt mee in GitHub',
     tekst:
       'De GitHub-koppeling voor agents werkt. Aanmelden via de browser lukte niet, dus leest de koppeling nu een token met alleen leesrechten uit de computer van Marc. De eerste vraag, welke issues er openstaan, gaf het juiste antwoord: geen.',
