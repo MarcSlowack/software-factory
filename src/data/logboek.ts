@@ -9,7 +9,7 @@ export const logboek: LogItem[] = [
     datum: '2026-12-21',
     titel: 'Een plafond op de kosten',
     tekst:
-      'De sleutel voor ElevenLabs heeft nu een vaste creditlimiet per periode en mag alleen spraak maken. Cloudflare draait op het gratis plan, dat stopt in plaats van te factureren. Claude Pro heeft een vaste prijs. Zo kan de factory nooit onverwacht veel kosten.',
+      'De sleutel voor ElevenLabs heeft nu een vaste creditlimiet per periode en mag alleen spraak maken. Cloudflare draait op het gratis plan, dat stopt in plaats van te factureren. Claude Pro heeft een vaste prijs. Alleen het budget voor GitHub Actions moet nog nagekeken worden.',
     fase: 6,
   },
   {
