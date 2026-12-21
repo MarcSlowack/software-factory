@@ -11,6 +11,9 @@ export const logboek: LogItem[] = [
     tekst:
       'Met een klein script krijgt elke taak een eigen map en een eigen branch, vanaf de nieuwste versie van main. Zo kunnen twee Claude-sessies tegelijk werken zonder elkaar in de weg te zitten. Het script is getest met twee worktrees naast elkaar.',
     fase: 4,
+  },
+  {
+    datum: '2026-12-21',
     titel: 'De eerste terugblik',
     tekst:
       'De factory meet nu drie dingen: hoe snel een pull request gemerged wordt, hoe vaak de review een echte fout vindt en hoe vaak er iets misgaat. In de eerste week werd de helft van de pull requests binnen vier minuten gemerged, leidde de review bij vijf van de zeven pull requests tot een verbetering en waren er drie verstoringen.',
