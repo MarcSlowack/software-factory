@@ -59,7 +59,11 @@ ver de bouw van de factory staat. Agents bouwen, een mens reviewt en merget.
 ## MCP-koppelingen
 
 - `.mcp.json` bevat twee servers: `github` (officiële GitHub MCP) en `elevenlabs` (gehoste ElevenLabs
-  MCP). Er staat geen sleutel in de repository. Elke gebruiker meldt zich zelf aan.
+  MCP). Er staat geen sleutel in de repository.
+- GitHub ondersteunt geen OAuth vanuit Claude Code. De server leest daarom een fine-grained token uit
+  de omgevingsvariabele `GITHUB_PAT` (alleen deze repository, alleen leesrechten). Zet die variabele
+  op je eigen computer, nooit in een bestand in de repository.
+- ElevenLabs meldt zich aan via OAuth in de browser.
 - Testen: start `claude` in de repository, typ `/mcp`, kies een server en meld je aan. Vraag daarna
   bijvoorbeeld "welke issues staan open?" of "welke stemmen heb ik?".
 - De GitHub MCP kan schrijven. De harde regels gelden ook daar: nooit mergen en nooit naar `main`
