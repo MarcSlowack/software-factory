@@ -9,7 +9,7 @@ export const logboek: LogItem[] = [
     datum: '2026-12-21',
     titel: 'Tien taken door de lopende band',
     tekst:
-      'Sinds de eerste test zijn tien taken van issue tot merge gegaan, telkens met een eigen branch, een groene check, een AI-review en een merge door Marc. Daarmee is de werkstroom van fase 3 bewezen.',
+      'Sinds de eerste test zijn tien taken van issue tot merge gegaan, telkens met een eigen branch, een groene check en een merge door Marc. Sinds pull request 14 kijkt ook Claude elke wijziging na. Daarmee is de werkstroom van fase 3 bewezen.',
     fase: 3,
   },
   {
