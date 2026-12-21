@@ -89,7 +89,7 @@ export const fases: Fase[] = [
     week: 'Week 4 en doorlopend',
     samenvatting: 'Meten wat de factory oplevert en kost, en bijsturen.',
     taken: [
-      { titel: 'Kostenlimieten ingesteld', status: 'gepland' },
+      { titel: 'Kostenlimieten ingesteld', status: 'klaar' },
       { titel: 'Eerste wekelijkse terugblik', status: 'gepland' },
     ],
   },
