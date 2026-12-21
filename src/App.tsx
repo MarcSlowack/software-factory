@@ -1,3 +1,4 @@
+import { useEffect } from 'react'
 import { fases } from './data/fases'
 import { logboek } from './data/logboek'
 import { werkstroom } from './data/werkstroom'
@@ -9,6 +10,7 @@ import {
   huidigeFase,
   laatsteBijwerking,
   openBeslissingen,
+  paginaTitel,
   totaleVoortgang,
 } from './lib/voortgang'
 
@@ -17,6 +19,10 @@ export default function App() {
   const nu = huidigeFase(fases)
   const open = openBeslissingen(fases)
   const bijgewerkt = laatsteBijwerking(logboek)
+
+  useEffect(() => {
+    document.title = paginaTitel(voortgang.procent)
+  }, [voortgang.procent])
 
   return (
     <>
