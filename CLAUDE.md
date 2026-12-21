@@ -33,7 +33,8 @@ ver de bouw van de factory staat. Agents bouwen, een mens reviewt en merget.
 - `.github/workflows/claude-review.yml`: Claude reviewt elke pull request (advies, nooit goedkeuring).
 - `.github/workflows/claude.yml`: `@claude` in een issue of pull request start Claude in GitHub.
   Claude zet het werk op een branch `claude/issue-<nr>-...` en plaatst in het issue een link
-  "Create PR". Marc opent daarmee de pull request, zodat CI en de review starten.
+  "Create PR". Marc opent daarmee de pull request, zodat CI en de review starten. Dit geldt
+  alleen voor werk dat Claude in GitHub start. Lokaal blijft `feat/<issue>-...` de regel.
 - Beide gebruiken het secret `CLAUDE_CODE_OAUTH_TOKEN` (Claude Pro). Pas de review aan via de
   prompt in `claude-review.yml`.
 
