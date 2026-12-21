@@ -71,7 +71,7 @@ export const fases: Fase[] = [
     samenvatting: 'Meerdere agents tegelijk, elk in een eigen worktree.',
     taken: [
       { titel: 'Worktrees ingericht', status: 'klaar' },
-      { titel: 'Twee parallelle sessies op aparte taken', status: 'gepland' },
+      { titel: 'Twee parallelle sessies op aparte taken', status: 'klaar' },
     ],
   },
   {

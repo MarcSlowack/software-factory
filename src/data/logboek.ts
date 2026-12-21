@@ -7,6 +7,13 @@ import type { LogItem } from './types'
 export const logboek: LogItem[] = [
   {
     datum: '2026-12-21',
+    titel: 'Twee sessies tegelijk aan het werk',
+    tekst:
+      'Twee Claude-sessies startten op dezelfde seconde, elk aan een eigen issue en op een eigen branch. De ene zette de voortgang in de titel van het tabblad, de andere kortte het logboek in tot de vijf nieuwste regels. Ze waren klaar in 35 en 46 seconden en zaten elkaar niet in de weg.',
+    fase: 4,
+  },
+  {
+    datum: '2026-12-21',
     titel: 'Elke sessie een eigen werkplaats',
     tekst:
       'Met een klein script krijgt elke taak een eigen map en een eigen branch, vanaf de nieuwste versie van main. Zo kunnen twee Claude-sessies tegelijk werken zonder elkaar in de weg te zitten. Het script is getest met twee worktrees naast elkaar.',
