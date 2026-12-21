@@ -56,8 +56,8 @@ export const fases: Fase[] = [
     samenvatting: 'Elke taak volgt dezelfde lopende band.',
     taken: [
       { titel: 'Werkstroom vastgelegd in CLAUDE.md en skills', status: 'klaar' },
-      { titel: 'Eerste taak via de volledige werkstroom gemerged', status: 'gepland' },
-      { titel: 'Vijf kleine taken gemerged', status: 'gepland' },
+      { titel: 'Eerste taak via de volledige werkstroom gemerged', status: 'klaar' },
+      { titel: 'Vijf kleine taken gemerged', status: 'klaar' },
     ],
   },
   {
