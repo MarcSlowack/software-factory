@@ -48,8 +48,7 @@ export const fases: Fase[] = [
       { titel: 'Subagents: tester en reviewer', status: 'klaar' },
       {
         titel: 'MCP-koppeling voor GitHub',
-        status: 'wacht',
-        noot: 'Staat in .mcp.json, nog niet getest',
+        status: 'klaar',
       },
     ],
   },

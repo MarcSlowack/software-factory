@@ -7,6 +7,13 @@ import type { LogItem } from './types'
 export const logboek: LogItem[] = [
   {
     datum: '2026-12-21',
+    titel: 'Claude kijkt mee in GitHub',
+    tekst:
+      'De GitHub-koppeling voor agents werkt. Aanmelden via de browser lukte niet, dus leest de koppeling nu een token met alleen leesrechten uit de computer van Marc. De eerste vraag, welke issues er openstaan, gaf het juiste antwoord: geen.',
+    fase: 2,
+  },
+  {
+    datum: '2026-12-21',
     titel: 'Twee sessies tegelijk aan het werk',
     tekst:
       'Twee Claude-sessies startten op dezelfde seconde, elk aan een eigen issue en op een eigen branch. De ene zette de voortgang in de titel van het tabblad, de andere kortte het logboek in tot de vijf nieuwste regels. Ze waren klaar in 35 en 46 seconden en zaten elkaar niet in de weg.',
